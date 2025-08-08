@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-    <title>Login - MyTani</title>
+    <title>Login - MyHarau</title>
 
     <!-- Favicons -->
     <link href="{{ asset('assets/img/favicon.png') }}" rel="icon">
@@ -36,7 +36,7 @@
                             <div class="d-flex justify-content-center py-4">
                                 <a href="/" class="logo d-flex align-items-center w-auto">
                                     <img src="{{ asset('assets/img/logo.png') }}" alt="">
-                                    <span class="d-none d-lg-block">MyTani</span>
+                                    <span class="d-none d-lg-block">MyHarau</span>
                                 </a>
                             </div><!-- End Logo -->
 
@@ -90,8 +90,8 @@
 
                                         <!-- Register Link -->
                                         <div class="col-12">
-                                            <p class="small mb-0">Don't have an account? <a
-                                                    href="{{ route('register') }}">Create an account</a></p>
+                                            <p class="small mb-0">Belum punya akun? <a
+                                                    href="{{ route('register') }}">Buat akun sekarang</a></p>
                                         </div>
                                     </form>
                                 </div>
@@ -100,7 +100,10 @@
                     </div>
                 </div>
             </section>
-        </div>
+            <div class="text-center mt-3">
+               <a href="{{ url('/') }}" class="btn btn-secondary">
+                            <i class="fas fa-arrow-left me-2"></i> Kembali
+                        </a>         
     </main><!-- End #main -->
 
     <!-- Vendor JS Files -->

@@ -16,6 +16,7 @@ class ModelPayment extends Model
         'productId',
         'quantity',
         'payment_method',
+        'delivery_method',
         'payment_status',
         'payment_date',
         'total_paid',
@@ -38,4 +39,5 @@ class ModelPayment extends Model
     {
         return $this->belongsTo(ModelProduk::class, 'productId', 'id');
     }
+    
 }

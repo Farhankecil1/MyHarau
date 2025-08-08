@@ -8,18 +8,21 @@ return new class extends Migration
 {
     public function up()
     {
-        Schema::create('tb_payment', function (Blueprint $table) {
-            $table->id();
-            $table->unsignedBigInteger('user_id'); // Menambahkan kolom user_id
-            $table->foreignId('productId')->constrained('id')->on('tb_produk')->onDelete('cascade');
-            $table->integer('quantity');
-            $table->string('payment_method');
-            $table->string('payment_status');
-            $table->date('payment_date');
-            $table->decimal('total_paid', 10, 2);
-            $table->integer('status')->default(0)->nullable();
-            $table->timestamps();
-        });
+        $latestTransactions = ModelPayment::where('payment_status', 'berhasil')
+        ->join('users', 'tb_payment.user_id', '=', 'users.id')
+        ->join('tb_produk', 'tb_payment.productId', '=', 'tb_produk.id')
+        ->join('users as seller', 'tb_produk.user_id', '=', 'seller.id')
+        ->select(
+            'tb_payment.*',
+            'users.name as buyer_name',
+            'seller.name as seller_name',
+            'seller.shop_name',
+            'tb_produk.name as product_name'
+        )
+        ->orderBy('tb_payment.created_at', 'desc')
+        ->take(5)
+        ->get();
+    
     }
 
     public function down()

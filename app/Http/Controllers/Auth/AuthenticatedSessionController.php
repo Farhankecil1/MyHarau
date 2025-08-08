@@ -38,7 +38,22 @@ class AuthenticatedSessionController extends Controller
                 return redirect()->intended('/dashboard');
             } elseif (Auth::user()->role_id == 1) {
                 // Redirect to user home page
-                return redirect()->intended('/home');
+                return redirect()->intended('/');
+            }elseif (Auth::user()->role_id == 2) {
+                // Redirect to user home page
+                return redirect()->intended('dashboardd');
+            }
+            elseif (Auth::user()->role_id == 3) {
+                // Redirect to user home page
+                return redirect()->intended('dashboardd');
+            }
+            elseif (Auth::user()->role_id == 4) {
+                // Redirect to user home page
+                return redirect()->intended('dashboardd');
+            }
+            elseif (Auth::user()->role_id == 5) {
+                // Redirect to user home page
+                return redirect()->intended('dashboardd');
             }
 
         }

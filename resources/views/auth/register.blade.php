@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-    <title>Register - MyTani</title>
+    <title>Register - MyHarau</title>
     <meta content="" name="description">
     <meta content="" name="keywords">
 
@@ -28,15 +28,14 @@
                             <div class="d-flex justify-content-center py-4">
                                 <a href="{{ url('/') }}" class="logo d-flex align-items-center w-auto">
                                     <img src="{{ asset('assets/img/logo.png') }}" alt="">
-                                    <span class="d-none d-lg-block">MyTani</span>
+                                    <span class="d-none d-lg-block">MyHarau</span>
                                 </a>
                             </div>
 
                             <div class="card mb-3">
                                 <div class="card-body">
-
                                     <div class="pt-4 pb-2">
-                                        <h5 class="card-title text-center pb-0 fs-4">Create an Account</h5>
+                                        <h5 class="card-title text-center pb-0 fs-4">Buat akun</h5>
                                         <p class="text-center small">Enter your personal details to create an account
                                         </p>
                                     </div>
@@ -83,13 +82,13 @@
                                         </div>
 
                                         <div class="col-12">
-                                            <button class="btn btn-primary w-100" type="submit">Create Account</button>
+                                            <button class="btn btn-primary w-100" type="submit">Buat akun</button>
                                         </div>
                                         <div class="col-12">
-                                            <p class="small mb-0">Already have an account? <a
+                                            <p class="small mb-0">Sudah punya akun? <a
                                                     href="{{ route('login') }}">Log in</a></p>
-                                            <p class="small mb-0">Are you a seller? <a
-                                                    href="{{ route('register.seller') }}">Register</a></p>
+                                            <p class="small mb-0">Apakah kamu mitra? <a
+                                                    href="{{ route('register.seller') }}">daftar mitra</a></p>
                                         </div>
                                     </form>
 

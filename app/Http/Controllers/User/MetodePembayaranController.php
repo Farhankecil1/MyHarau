@@ -37,16 +37,14 @@ class MetodePembayaranController extends Controller
         // Hitung total harga
         $finalTotal = $request->session()->get('finalTotal', 0);
 
-        // Simpan pembayaran ke database (buat model `Payment` jika diperlukan)
-        /*
+        
         Payment::create([
             'user_id' => $user->id,
             'total_amount' => $finalTotal,
             'payment_method' => $request->payment_method,
             'status' => 'pending', // Status awal pembayaran
         ]);
-        */
-
+    
         return redirect()->route('checkout.payment')->with('success', 'Pembayaran berhasil dilakukan.');
     }
 }
